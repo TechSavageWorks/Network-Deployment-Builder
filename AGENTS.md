@@ -10,3 +10,7 @@ Nothing yet. As of Dec 6 2026 the repository holds no app code, build files or r
 - Fill in this file: what the app is, the layout, the build and test commands, and any project rules.
 - Replace the README with the showcase layout from the standard (section 1) once there are real features, an icon and a release to describe. Don't describe features before they exist.
 - Add a `DEVELOPMENT_HANDOFF.md` once there is something to hand over.
+
+## Cloud agent handoffs
+
+For Claude Code and Codex Cloud, follow the [shared handoff standard](https://github.com/TechSavageWorks/.github/blob/main/docs/CROSS_AGENT_HANDOFF.md). Record approved project scope in the issue or draft PR before editing. Push small, reviewed checkpoints during the work and before long builds; include actual test results, blockers, and the next step. Have one writer per task branch, and preserve this repository’s existing release rules. The GitHub checkpoint captures pushed work only.
